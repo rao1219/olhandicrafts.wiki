@@ -3,7 +3,7 @@
 	ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)" 
 	brew update
 	sudo brew install git
-(如果是windows，就忽略这一步，在官网下一个git bash)
+**(如果是windows，就忽略这一步，在官网下一个git bash)**
 
 ### 2. 程序拉到本地
 
