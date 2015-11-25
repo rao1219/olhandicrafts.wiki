@@ -27,7 +27,7 @@
 
 ### 6. 手势识别
 需要先安装intel RealSense SDK [戳这里下载](https://software.intel.com/zh-cn/intel-realsense-sdk/download)    
-安起来挺麻烦的，而且有的电脑不支持RealSense   
+安起来比较费时间，几个包加起来2G左右，安之前要确认下电脑是否支持RealSense   
 如果不安装，可以把程序切换到跳过手势识别而直接登陆的版本：
 
 	git checkout dev-nocamera
