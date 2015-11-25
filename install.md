@@ -26,7 +26,7 @@
 ### 5. 打开浏览器: [https://localhost/olhandicrafts](https://localhost/olhandicrafts) 就可以看了
 
 ### 6. 手势识别
-该模块需要先安装intel RealSense SDK [戳这里下载](https://software.intel.com/zh-cn/intel-realsense-sdk/download)    
+需要先安装intel RealSense SDK [戳这里下载](https://software.intel.com/zh-cn/intel-realsense-sdk/download)    
 安起来挺麻烦的，而且有的电脑不支持RealSense   
 如果不安装，可以把程序切换到跳过手势识别而直接登陆的版本：
 
