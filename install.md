@@ -8,6 +8,10 @@
 	echo "$link=@mysql_connect("localhost","root","自己数据库的密码");" >>conn/connect.php
 	echo "mysql_query('use **');" >>conn/connect.php //**这里填新建的数据库名
 
+### data写入数据库
+```sql
+	LOAD DATA LOCAL INFILE './data.txt' INTO TABLE `crafts` Fields Terminated By '\t' Lines Terminated By '\n';
+```
 
 ###  打开浏览器: [https://localhost/olhandicrafts](https://localhost/olhandicrafts) 就可以看了
 
