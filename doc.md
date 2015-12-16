@@ -29,7 +29,7 @@
 
 
 #### [订单处理](http://localhost/olhandicrafts/items.php?id=1)
-_用户选中商品加入购物车，数据以JSON的形式存入SESSION，查看购物车时从$_SESSION[‘orderlist’]里面拿出商品清单，将每条JSON解析出来发送给前端页面用以展示_
++ _用户选中商品加入购物车，数据以JSON的形式存入SESSION，查看购物车时从$_SESSION[‘orderlist’]里面拿出商品清单，将每条JSON解析出来发送给前端页面用以展示_
 + 用户选中商品加入购物车，数据以数组的形式存入SESSION，查看购物车时从$_SESSION[‘orderlist’]里面拿出商品清单，发送给前端页面用以展示
 
 
