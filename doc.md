@@ -83,5 +83,7 @@
 + 贪吃蛇是原生js-dom操作，除了jquery外没有用到其他框架 
 + 后两个移植自android平台，原项目是基于javascript语言，cocos2d-x游戏引擎 从安卓平台移植到h5 修改参数把视图适配成浏览器端
 
+#### [订单抽奖]()
+#### [机器人客服](http://localhost/olhandicrafts/robot.php)
 #### [管理员权限](http://localhost/olhandicrafts/member.php)
 + 管理员拥有高级权限,可以查看订单表，查看众筹表，查看产品表，查看评价表
