@@ -34,7 +34,7 @@
 #### [个人账户](http://localhost/olhandicrafts/member.php)
 + 提供登陆注册、设定收件地址等初始信息、可对密码邮箱手机，用户头像等进行修改
 + 可查看订单、众筹记录、我的发布
-+ 部分个人信息采用md5加密，能有效防止XSS注入等恶意行为引起信息泄露，更加安全
++ 部分个人信息采用md5加密，能有效防止信息泄露，更加安全
 
 
 #### [手势登录](http://localhost/olhandicrafts/camera.php)
